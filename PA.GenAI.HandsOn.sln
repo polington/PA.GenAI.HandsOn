@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PA.GenAI.HandsOn", "PA.GenAI.HandsOn\PA.GenAI.HandsOn.csproj", "{6A914849-2F26-430C-AE79-F25949758FC3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PA.GenAI.SemanticKernal", "PA.GenAI.SemanticKernal\PA.GenAI.SemanticKernal.csproj", "{5D86C8B0-E531-4613-8355-A2FEEF1DB442}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A914849-2F26-430C-AE79-F25949758FC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A914849-2F26-430C-AE79-F25949758FC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A914849-2F26-430C-AE79-F25949758FC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A914849-2F26-430C-AE79-F25949758FC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D86C8B0-E531-4613-8355-A2FEEF1DB442}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D86C8B0-E531-4613-8355-A2FEEF1DB442}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D86C8B0-E531-4613-8355-A2FEEF1DB442}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D86C8B0-E531-4613-8355-A2FEEF1DB442}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E2C38D9-EFD2-4D89-B184-FDB121AAEB08}
+	EndGlobalSection
+EndGlobal
