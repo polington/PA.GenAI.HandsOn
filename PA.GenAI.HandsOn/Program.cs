@@ -8,18 +8,13 @@ using PA.GenAI.HandsOn;
 string filePath = Path.GetFullPath("appsettings.json");
 var config = new ConfigurationBuilder()
     .AddJsonFile(filePath)
-    .Build();
+    .Build(); 
 
 // Set your values in appsettings.json
 string apiKey = config["PROJECT_KEY"]!;
 string endpoint = config["PROJECT_ENDPOINT"]!;
-string deploymentName = config["DEPLOYMENT_NAME"]!;
-//Deployment Name: semantic-kernal-poc-gpt-4o
-//api key : 85pFtA73e61hMIwFUxRmTdnWswnGMe2PPLVZMqKH0fyUTfAPy9LgJQQJ99BJACYeBjFXJ3w3AAABACOGCDvo
-//Projet End point : https://semantic-kernal-poc.openai.azure.com/
-
-
-
+string deploymentName = config["DEPLOYMENT_NAME"]!; 
+ 
 // Create a kernel with Azure OpenAI chat completion
 var builder = Kernel.CreateBuilder().AddAzureOpenAIChatCompletion(deploymentName, endpoint, apiKey);
 Kernel kernel = builder.Build();
