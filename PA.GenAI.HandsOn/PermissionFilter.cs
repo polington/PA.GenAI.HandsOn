@@ -1,7 +1,7 @@
 ﻿using Microsoft.SemanticKernel;
 
 #region "Filters"
-// Create the function filer class
+// Create the function filer class for permission checking
 public class PermissionFilter : IFunctionInvocationFilter
 {
     public async Task OnFunctionInvocationAsync(FunctionInvocationContext context, Func<FunctionInvocationContext, Task> next)
